@@ -103,4 +103,32 @@ Below, is a list of options that you can access using get_option();
 * saturday
 * sunday
 
-### Notes
+### Shortcodes
+
+**General**
+* Company Name: `[companyName]`
+* Company Logo: `[companyLogo]` 
+* Company Number: `[companyNumber]`
+
+**Contact Details**
+* E-Mail: `[email]`  
+* Main Number: `[mainNumber id="page-name"]`
+* Alternate Number: `[altNumber id="page-name"]`
+* Fax Number: `[faxNumber]`
+* List all Numbers: `[listNumbers]`
+* Get Specific Number: `[getNumber address="required" id="required" title="required"]`
+
+**Address Details**
+* Get Specific Address: `[getNumber address="required" id="required" title="required"]`
+* Full Schema: `[fullSchema id="required"]`
+
+**Google Map**
+* Get Map: `[getMap address="required"]`
+
+**Social Links**
+* Social: `[socialLinks title="required" schema="hide/show" id="required"]`
+
+**Opening Times**
+* Opening Times: `[openingTimes title="required" schema="hide" id="required"]`
+
+On the plugin, there is a help page where all of the above shortcodes are included in a "shortcode generator". On the "Address Section" - I have also included a getNumber and getAddress shortcode generator.
