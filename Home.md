@@ -4,7 +4,7 @@ This plugin is designed to ease the process of storing important customer inform
 
 All plugin options are accessible using:
 
-` <?php $myOption = get_option( 'my_option ); var_dump($myOption); ?>`
+` <?php $myOption = get_option( 'my_option' ); var_dump($myOption); ?>`
 
 ## Address Details
 
