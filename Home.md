@@ -26,26 +26,27 @@ Here, you can control the company logo, favicon, apple touch icon, main contact 
 
 Below, is a list of options that you can access using get_option();
 
-* company_name 
-* business_logo
-* business_logo_id
-* show_login_logo
-* imgWidth
-* imgHeight
-* favicon
-* favicon_id
-* apple_touch
-* apple_touch_id
-* autoTracking 
-* showTrackingAlert 
-* analytics_profile 
-* tel_no 
-* fax_no 
-* alt_no 
-* company_no 
-* e-mail_address
-* mw_typekit 
-* mw_google_font mw_edge
+* company_name _// will grab the site name, unless changed in plugin_
+* business_logo _// company logo array_
+* business_logo_id _// company logo image id_
+* show_login_logo _// if checked, enables logo to be shown on wp-admin page_
+* imgWidth _// allows WP to crop the logos width_
+* imgHeight _// allows WP to crop the logos height
+* favicon _// favicon array_
+* favicon_id _// favicon image id_
+* apple_touch _// apple touch icon array_
+* apple_touch_id _// apple touch icon id_
+* autoTracking _// turns event tracking script on_
+* showTrackingAlert _// enabled a javascript alert to prompt which ID you've clicked on_
+* analytics_profile _// UA-XXXXXXXX_
+* tel_no _// main company telephone number_
+* fax_no _// fax number_
+* alt_no _// alt number_
+* company_no _// company number, usually found on companies house_
+* e-mail_address _// uses email the site was started with, unless overtyped and saved_
+* mw_typekit _// add typekit script for fonts_
+* mw_google_font _// add google web font script for fonts_
+* mw_edge _// add edge script for fonts_
 
 ## Map Settings
 
@@ -55,20 +56,19 @@ You can also control the map zoom level, map marker icon, radius colour and dist
 
 Below, is a list of options that you can access using get_option();
 
-* mapShowPage
-* addressChoice
-* mapShow
-* zoom
-* mapMarker
-* pin
-* pinImage
-* markerWidth
-* markerHeight
-* radiusDistance
-* radius_colour_hex
-* showInfoWindow
-* mapStyle
-* customMap
+* mapShowPage _// choose pages that map will featured on_
+* addressChoice _// choose the maps default address_
+* zoom _// control google map zoom_
+* mapMarker _// decide on marker or radius_
+* pin _// use default pin, or custom uploaded pin_
+* pinImage _// image id of the above decision_
+* markerWidth _// limit pin width_
+* markerHeight _// limit pin height_
+* radiusDistance _// stores how big radius will be_
+* radius_colour_hex _// stores radius colour_
+* showInfoWindow _// true/false on whether to show window_
+* mapStyle _// allows user to choose grey, pale, colourful, or a custom map_
+* customMap _// add in custom map style_
 
 ## Social Settings
 
@@ -76,13 +76,13 @@ Within social, you can control Facebook, Twitter, LinkedIn, Google Plus account 
 
 Below, is a list of options that you can access using get_option();
 
-* mwSocialStyles
-* mwSocialIcons
-* twitter
-* facebook
-* linkedIn
-* googlePlus
-* newSocialNetwork
+* mwSocialStyles _// enqueue plugin css for social_
+* mwSocialIcons _// enqueue plugin iconfont for social icons_
+* twitter _// twitter..._
+* facebook _// facebook..._
+* linkedIn _// linkedin..._
+* googlePlus _// googlePlus..._
+* newSocialNetwork _// array of any ajax created social networks_
 
 "newSocialNetwork" creates an array of any new social media accounts that are added to the plugin. Access this by using a foreach loop.
 
@@ -92,16 +92,16 @@ Here, you can decide how to format your opening times as well as manage the time
 
 Below, is a list of options that you can access using get_option();
 
-* openingTimeFormat
-* twentyFourSeven
-* monFriTimes
-* monday
-* tuesday
-* wednesday
-* thursday
-* friday
-* saturday
-* sunday
+* openingTimeFormat _// stores format choice_
+* twentyFourSeven _// 24-7 formatting_
+* monFriTimes _// mon-fri formatting_
+* monday _// monday opening times_
+* tuesday _// tuesday opening times_
+* wednesday _// wednesday opening times_
+* thursday _// thursday opening times_
+* friday _// friday opening times_
+* saturday _// saturday opening times_
+* sunday _// sunday opening times_
 
 ### Shortcodes
 
