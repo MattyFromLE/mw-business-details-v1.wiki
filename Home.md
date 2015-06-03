@@ -6,6 +6,29 @@ All plugin options are accessible using:
 
 ` <?php $myOption = get_option( 'my_option' ); var_dump($myOption); ?>`
 
+$addresses = get_option( 'business_address' );
+
+		foreach ($addresses as $addressName => $addressDetails) {
+
+			if ( $addressName == 'watford' ) {
+
+				$line1 = $addressDetails['street_address'];
+				$line2 = $addressDetails['address_locality'];
+				$line3 = $addressDetails['address_region'];
+				$pc = $addressDetails['postal_code'];
+
+				echo '<div class="address"><ul>';
+
+				echo '<li>'.$line1.'</li>';
+				echo '<li>'.$line2.'</li>';
+				echo '<li>'.$line3.'</li>';
+				echo '<li>'.$pc.'</li>';
+
+				echo '</ul></div>';
+			}
+
+		}
+
 ## Address Details
 
 In this section, you're able to add as many addresses as you'd like. The longitude and latitude fields are completed automatically - you can overwrite these should it not be the correct location.
